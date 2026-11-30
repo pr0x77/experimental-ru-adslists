@@ -1,4 +1,6 @@
+||24smi.info^
 ||24smi.net^
+||24smi.press^
 ||2xclick.ru^
 ||acint.net^
 ||adaptv.ru^
@@ -48,9 +50,12 @@
 ||liveinternet.ru^
 ||lptracker.ru^
 ||mail.ru^
+||max-admin.ru^
+||max.ru^
 ||mds.yandex.net^
 ||mediadash.ru^
 ||mediametrics.ru^
+||messaging-platform.org^
 ||mindbox.ru^
 ||moe.video^
 ||mradx.net^
@@ -60,10 +65,12 @@
 ||new-programmatic.com^
 ||ohmy.bid^
 ||ok.ru^
+||oneme.ru^
 ||openfpcdn.io^
 ||otm-r.com^
 ||ozon.kz^
 ||ozonru.me^
+||pep-corp.com^
 ||programmatica.com^
 ||pxltag.com^
 ||rambler-co.ru^
@@ -77,8 +84,11 @@
 ||sspnet.tech^
 ||stat.wildberries.ru^
 ||terratraf.com^
+||tetrika.pro^
 ||tns-counter.ru^
 ||top100.ru^
+||trace-flow.ru^
+||tutors-online.ru^
 ||uiscom.ru^
 ||ussp.io^
 ||utraff.com^
@@ -102,4 +112,3 @@
 ||yandexcloud.net^
 ||yandexmetrica.com^
 ||yastatic.net^
- 
