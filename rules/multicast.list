@@ -48,7 +48,6 @@ DST-PORT,445
 
 # --- QUIC (HTTP/3) & STUN / WebRTC Anti-Leak ---
 # Forces TCP fallback (avoids UDP-over-TCP lag) and blocks STUN IP probing
-AND,((PROTOCOL,UDP),(DST-PORT,443))
 AND,((PROTOCOL,UDP),(DST-PORT,3478))
 AND,((PROTOCOL,UDP),(DST-PORT,19302))
 DST-PORT,5349
