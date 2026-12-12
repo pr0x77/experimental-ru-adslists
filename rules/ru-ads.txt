@@ -8,6 +8,7 @@
 .24smi.info
 .24smi.net
 .24smi.press
+.2gis.com
 .2xclick.ru
 .acint.net
 .adaptv.ru
@@ -35,6 +36,7 @@
 .bidvol.com
 .bumlam.com
 .buzzoola.com
+.calltouch.ru
 .calltracking.ru
 .clarity.ms
 .comagic.ru
@@ -48,6 +50,7 @@
 .getrcmx.com
 .giraff.io
 .hsmedia.ru
+.hybrid.ai
 .icmp0.ru
 .imgsmail.ru
 .ingest.us.sentry.io
@@ -119,6 +122,3 @@
 .yandexcloud.net
 .yandexmetrica.com
 .yastatic.net
-.hybrid.ai
-.calltouch.ru
-.2gis.com
