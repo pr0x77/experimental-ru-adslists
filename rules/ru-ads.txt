@@ -119,3 +119,6 @@
 .yandexcloud.net
 .yandexmetrica.com
 .yastatic.net
+.hybrid.ai
+.calltouch.ru
+.2gis.com
