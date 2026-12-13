@@ -73,7 +73,6 @@ DOMAIN-SUFFIX,lptracker.ru
 DOMAIN-SUFFIX,mail.ru
 DOMAIN-SUFFIX,max-admin.ru
 DOMAIN-SUFFIX,max.ru
-DOMAIN-SUFFIX,mds.yandex.net
 DOMAIN-SUFFIX,mediadash.ru
 DOMAIN-SUFFIX,mediametrics.ru
 DOMAIN-SUFFIX,megabitus.com
